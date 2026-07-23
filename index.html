@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <title>To-Do List</title>
+
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="todo-app">
+
+            <h2>
+                To-Do List
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXAZl2YylNWrZcFY8T4E7jsaEJcXfS-kIklQ&s"
+                    alt="Todo Icon">
+            </h2>
+
+            <div class="row">
+                <input
+                    type="text"
+                    id="input_box"
+                    placeholder="Add your task"
+                    aria-label="Task Input">
+
+                <button onclick="addTask()">Add</button>
+            </div>
+
+            <ul id="list_container"></ul>
+
+        </div>
+
+    </div>
+
+    <script src="index.js"></script>
+
+</body>
+</html>
